@@ -1,0 +1,7 @@
+time,process,event
+0,P1,start
+5,P1,finish
+5,P2,start
+14,P2,finish
+14,P3,start
+20,P3,finish
